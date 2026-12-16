@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:84ADFF,100:D4ADFC&height=170&section=header&text=Kunal%20Jadhav&fontSize=42&fontAlignY=35&animation=fadeIn&fontColor=FFFFFF&desc=Aspiring%20Data%20Scientist%20%26%20AI%20Developer&descAlignY=60&descSize=16" width="100%" alt="Kunal Jadhav Header" />
+<img src="./kunal-jadhav-header.svg"
+     width="100%"
+     alt="Kunal Jadhav - Aspiring Data Scientist and AI Developer" />
 
 </div>
 
