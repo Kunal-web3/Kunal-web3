@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-labelledby="title desc">
+  <title id="title">Kunal Jadhav</title>
+  <desc id="desc">Aspiring Data Scientist and AI Developer</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#253c70"/>
+      <stop offset="52%" stop-color="#526ea8"/>
+      <stop offset="100%" stop-color="#8c67b8"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d9e7ff" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#e8d7ff" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="230" rx="22" fill="url(#bg)"/>
+  <path d="M0 0H1200V64C1010 105 870 28 668 68S280 130 0 74Z" fill="url(#shine)"/>
+  <path d="M0 188C180 147 315 218 500 184S850 139 1020 182 1140 195 1200 176V230H0Z" fill="#111a32" opacity="0.22"/>
+  <path d="M50 36H1150" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+  <path d="M50 194H1150" stroke="url(#line)" stroke-width="1.5"/>
+  <g fill="#ffffff" opacity="0.55">
+    <circle cx="104" cy="82" r="2"/><circle cx="1090" cy="74" r="2"/><circle cx="1038" cy="155" r="1.6"/>
+    <circle cx="170" cy="158" r="1.5"/><circle cx="970" cy="43" r="1.4"/><circle cx="286" cy="51" r="1.2"/>
+  </g>
+  <text x="600" y="111" text-anchor="middle" fill="#ffffff" font-family="Montserrat, Inter, Arial, sans-serif" font-size="55" font-weight="700" letter-spacing="0.5">Kunal Jadhav</text>
+  <text x="600" y="154" text-anchor="middle" fill="#edf2ff" font-family="Montserrat, Inter, Arial, sans-serif" font-size="23" font-weight="500" letter-spacing="1.1">ASPIRING DATA SCIENTIST &amp; AI DEVELOPER</text>
+  <text x="600" y="180" text-anchor="middle" fill="#e1ddf5" font-family="Inter, Arial, sans-serif" font-size="13" letter-spacing="2.4">DATA SCIENCE  •  MACHINE LEARNING  •  SOFTWARE DEVELOPMENT</text>
+</svg>
