@@ -1,19 +1,19 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:84ADFF,100:D4ADFC&height=150&section=header&text=Kunal%20Jadhav&fontSize=38&fontAlignY=35&animation=fadeIn&fontColor=FFFFFF&desc=Full%20Stack%20Developer&descAlignY=60&descSize=18" width="100%" alt="Kunal Jadhav Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:84ADFF,100:D4ADFC&height=170&section=header&text=Kunal%20Jadhav&fontSize=38&fontAlignY=33&animation=fadeIn&fontColor=FFFFFF&desc=Aspiring%20Data%20Scientist%20%26%20AI%20Developer&descAlignY=60&descSize=16" width="100%" alt="Kunal Jadhav Header" />
 
 </div>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=30&duration=4000&pause=1000&color=84ADFF&center=true&vCenter=true&width=600&height=100&lines=Hi+there!+I'm+Kunal+Jadhav;Full+Stack+Developer;AI%2FML+Enthusiast;Always+Learning%2C+Always+Growing" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=27&duration=3500&pause=1000&color=84ADFF&center=true&vCenter=true&width=750&height=100&lines=Hi+there!+I'm+Kunal+Jadhav;Aspiring+Data+Scientist;AI%2FML+Developer;Building+Practical+Data+and+AI+Solutions;Always+Learning%2C+Always+Growing" alt="Typing SVG" />
 
 </div>
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=Kunal-web3)
+[![Profile Views](https://komarev.com/ghpvc/?username=Kunal-web3&label=Profile%20Views&color=84ADFF&style=flat)](https://github.com/Kunal-web3)
 
 </div>
 
@@ -21,36 +21,58 @@
 
 ## 👨‍💻 About Me
 
-<img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="300" alt="Developer Animation" />
+<img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="280" alt="Developer Animation" />
 
-I'm a passionate technology enthusiast focused on **MERN Stack Development**. I love building useful web applications, solving problems, and continuously improving my skills.
+I'm a **B.Tech Computer Science and Engineering (Artificial Intelligence) student** passionate about Data Science, Artificial Intelligence, Machine Learning and software development.
 
-- 🔭 Currently on my journey to become **industry-ready**
-- 🌱 Learning **AI/ML and Data Science**
-- 👯 Looking to collaborate on **innovative projects**
-- 💬 Ask me about **Java, Python, JavaScript, C++, and MERN Stack**
-- 📫 Reach me at **[kj115014@gmail.com](mailto:kj115014@gmail.com)**
-- 🌐 Explore my projects on [GitHub](https://github.com/Kunal-web3)
+I enjoy exploring data, building machine learning solutions, developing AI-powered applications and turning practical problems into technology-driven solutions.
+
+- 🎓 Pursuing **B.Tech in CSE (Artificial Intelligence)**.
+- 🔭 Building practical projects in **Data Science, AI/ML and Full Stack Development**.
+- 🌱 Exploring **Machine Learning, Explainable AI, Financial NLP and AI Agents**.
+- 💡 Interested in **data-driven problem solving and intelligent applications**.
+- 👯 Open to collaborating on **AI, Machine Learning and software development projects**.
+- 💬 Ask me about **Python, Java, C++, Machine Learning, Data Analysis and Web Development**.
+- 📫 Reach me at **[kj115014@gmail.com](mailto:kj115014@gmail.com)**.
+- 🌐 Explore my **[Portfolio Website](https://kunal-jadhav-portfolio.vercel.app/)**.
+- 💻 Explore my **[GitHub Repositories](https://github.com/Kunal-web3)**.
 
 <br clear="right">
 
 ---
 
-## 🚀 Professional Skills
+## 🚀 Technical Skills
 
 <div align="center">
 
-### Languages & Frameworks
+### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=java,python,cpp,js,html,css,ts,php,react,tailwind,nextjs,nodejs,express,django,flask&perline=7" alt="Languages and Frameworks" />
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts,html,css&perline=8" alt="Programming Languages" />
 
-### Database & Cloud
+### Data Science & Artificial Intelligence
 
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,sqlite,firebase,netlify,vercel&perline=5" alt="Database and Cloud Technologies" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+<img src="https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge&logoColor=white" alt="XGBoost" />
+<img src="https://img.shields.io/badge/SHAP-527C9D?style=for-the-badge&logoColor=white" alt="SHAP" />
+<img src="https://img.shields.io/badge/FinBERT-315A9B?style=for-the-badge&logoColor=white" alt="FinBERT" />
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logoColor=white" alt="LangGraph" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logoColor=white" alt="Matplotlib" />
 
-### Tools & Technologies
+### Web Development & Backend
 
-<img src="https://skillicons.dev/icons?i=vscode,androidstudio,git,github,gitlab,figma,ai,postman,anaconda,ps,arduino,idea,bootstrap&perline=7" alt="Developer Tools" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,flask,tailwind,bootstrap&perline=7" alt="Web Development Technologies" />
+<br>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+
+### Databases
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite&perline=4" alt="Database Technologies" />
+
+### Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=vscode,git,github,gitlab,postman,anaconda,figma,vercel&perline=8" alt="Developer Tools" />
 
 </div>
 
@@ -78,16 +100,20 @@ I'm a passionate technology enthusiast focused on **MERN Stack Development**. I 
 
 <div align="center">
 
-<a href="https://linkedin.com/in/kunal-jadhav-kj">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-84ADFF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+<a href="https://kunal-jadhav-portfolio.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Explore%20My%20Work-84ADFF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Website" />
+</a>
+
+<a href="https://www.linkedin.com/in/kunal-jadhav-kj/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-D4ADFC?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
 <a href="https://github.com/Kunal-web3">
-  <img src="https://img.shields.io/badge/GitHub-Follow-D4ADFC?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub-Follow-84ADFF?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
 <a href="mailto:kj115014@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-84ADFF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-Contact-D4ADFC?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
 <br><br>
@@ -97,6 +123,8 @@ I'm a passionate technology enthusiast focused on **MERN Stack Development**. I 
 </div>
 
 <div align="center">
+
+### 💡 Always Learning. Always Building. Always Growing.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4ADFC,100:84ADFF&height=100&section=footer" width="100%" alt="Footer" />
 
